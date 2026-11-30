@@ -54,7 +54,7 @@
             let valid = true;
 
             let errors = {
-                nameError: /^[A-Za-z]{6,}$/.test(name),
+                nameError: /^[A-Za-z ]{6,}$/.test(name),
                 passError: password.length >= 6,
                 emailError:
                     /^[A-Za-z0-9._-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(
