@@ -1,0 +1,65 @@
+/* External CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 40px;
+}
+
+form {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    padding: 25px;
+    width: 400px;
+    max-width: calc(100% - 50px);
+    margin: 0 auto;
+    box-sizing: content-box;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"] {
+    width: 95%;
+    padding: 9px;
+    margin-top: 3px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus {
+    border-color: #4a7cff;
+}
+
+input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 22px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+#successMessage {
+    margin-top: 12px;
+    font-weight: bold;
+}

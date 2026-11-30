@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>Program-2</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        p {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+
+<body>
+    <p id="demo"></p>
+
+    <script>
+        let size = 0;
+        let growing = true;
+        const p = document.getElementById("demo");
+
+        setInterval(() => {
+            p.innerHTML = growing ? "TEXT GROWING" : "TEXT SHRINKING";
+            p.style.fontSize = size + "px";
+            p.style.color = growing ? "red" : "blue";
+
+            size += growing ? 5 : -5;
+
+            if (size >= 100) growing = false;
+            if (size <= 0) growing = true;
+        }, 50);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="students.css"?>
+<students>
+    <student>
+        <usn>1BM24CS001</usn>
+        <name>Arun Kumar</name>
+        <college>BMS Institute of Technology</college>
+        <programme>Computer Science and Engineering</programme>
+        <yearOfJoining>2024</yearOfJoining>
+        <email>arun@example.com</email>
+    </student>
+
+    <student>
+        <usn>1BM24EC002</usn>
+        <name>Priya Sharma</name>
+        <college>BMS Institute of Technology</college>
+        <programme>Electronics and Communication Engineering</programme>
+        <yearOfJoining>2024</yearOfJoining>
+        <email>priya@example.com</email>
+    </student>
+
+    <student>
+        <usn>1BM24ME003</usn>
+        <name>Rahul Verma</name>
+        <college>BMS Institute of Technology</college>
+        <programme>Mechanical Engineering</programme>
+        <yearOfJoining>2024</yearOfJoining>
+        <email>rahul@example.com</email>
+    </student>
+</students>

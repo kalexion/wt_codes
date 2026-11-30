@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="program-3.css" />
+
+    <style>
+        h2 {
+            text-align: center;
+            color: darkblue;
+            text-decoration: underline;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Registration Page</h2>
+
+    <form onsubmit="return validateForm();">
+        <label>First Name:</label>
+        <input type="text" id="fname" placeholder="Enter your name" />
+        <div id="nameError" class="error"></div>
+
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter your password" />
+        <div id="passError" class="error"></div>
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" />
+        <div id="emailError" class="error"></div>
+
+        <label>Mobile Number:</label>
+        <input type="tel" id="mobile" maxlength="10" placeholder="Enter 10 digit number" />
+        <div id="mobileError" class="error"></div>
+
+        <input type="submit" value="Register" />
+
+        <div id="successMessage"></div>
+    </form>
+
+    <script>
+        function validateForm() {
+            let name = document.getElementById("fname").value.trim();
+            let password = document.getElementById("password").value;
+            let email = document.getElementById("email").value.trim();
+            let mobile = document.getElementById("mobile").value.trim();
+
+            let valid = true;
+
+            let errors = {
+                nameError: /^[A-Za-z]{6,}$/.test(name),
+                passError: password.length >= 6,
+                emailError:
+                    /^[A-Za-z0-9._-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(
+                        email,
+                    ),
+                mobileError: /^[0-9]{10}$/.test(mobile),
+            };
+
+            let messages = {
+                nameError: "Name must contain at least 6 alphabets.",
+                passError: "Password must be at least 6 characters.",
+                emailError: "Enter a valid email address.",
+                mobileError:
+                    "Mobile number must contain exactly 10 digits.",
+            };
+
+            for (let id in errors) {
+                document.getElementById(id).textContent = errors[id]
+                    ? ""
+                    : messages[id];
+
+                if (!errors[id]) valid = false;
+            }
+
+            document.getElementById("successMessage").textContent = valid
+                ? "Registration successful!"
+                : "";
+
+            document.getElementById("successMessage").style.color = "green";
+
+            return false;
+        }
+    </script>
+</body>
+
+</html>
