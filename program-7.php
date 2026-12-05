@@ -9,7 +9,10 @@ foreach ($words as $word) {
         $statesList[0] = $word;
     }
 
-    if ((str_starts_with($word, "K") || (str_starts_with($word, "k"))) && str_ends_with($word, "s")) {
+    if (
+        (str_starts_with($word, "K") || str_starts_with($word, "k")) &&
+        str_ends_with($word, "s")
+    ) {
         $statesList[1] = $word;
     }
 

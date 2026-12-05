@@ -63,15 +63,8 @@ function add($a, $b)
     return $result;
 }
 
-$a = [
-    [1, 2],
-    [3, 4]
-];
-
-$b = [
-    [5, 6],
-    [7, 8]
-];
+$a = [[1, 2], [3, 4]];
+$b = [[5, 6], [7, 8]];
 
 echo "Matrix 1:\n";
 print_matrix($a);

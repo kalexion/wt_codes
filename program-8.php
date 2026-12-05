@@ -55,16 +55,18 @@
             } else {
                 echo "Error: " . $conn->error;
             }
-        } else if ($action == "delete") {
+        } elseif ($action == "delete") {
             $usn = $conn->real_escape_string($_POST["usn_delete"]);
             $query = "DELETE FROM students WHERE usn = '$usn'";
 
             if ($conn->query($query)) {
-                echo $conn->affected_rows > 0 ? "Students with USN: '$usn' deleted" : "No students with USN: '$usn'";
+                echo $conn->affected_rows > 0
+                    ? "Students with USN: '$usn' deleted"
+                    : "No students with USN: '$usn'";
             } else {
                 echo "Error: " . $conn->error;
             }
-        } else if ($action == "display") {
+        } elseif ($action == "display") {
             $result = $conn->query("SELECT * FROM students");
 
             if ($result->num_rows > 0) {
@@ -77,11 +79,11 @@
 
                 while ($row = $result->fetch_assoc()) {
                     echo "<tr>
-                        <td>{$row['usn']}</td>
-                        <td>{$row['name']}</td>
-                        <td>{$row['branch']}</td>
-                        <td>{$row['semester']}</td>
-                        <td>{$row['college']}</td>
+                        <td>{$row["usn"]}</td>
+                        <td>{$row["name"]}</td>
+                        <td>{$row["branch"]}</td>
+                        <td>{$row["semester"]}</td>
+                        <td>{$row["college"]}</td>
                     </tr>";
                 }
 
