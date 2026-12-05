@@ -1,6 +1,6 @@
 <?php
 
-function transpose($matrix)
+function transpose(array $matrix)
 {
     $result = [];
 
@@ -13,14 +13,14 @@ function transpose($matrix)
     return $result;
 }
 
-function print_matrix($matrix)
+function print_matrix(array $matrix)
 {
     foreach ($matrix as $row) {
         echo implode(" ", $row) . "\n";
     }
 }
 
-function multiply($a, $b)
+function multiply(array $a, array $b)
 {
     if (count($a[0]) != count($b)) {
         echo "Multiplication not possible\n";
@@ -45,7 +45,7 @@ function multiply($a, $b)
     return $result;
 }
 
-function add($a, $b)
+function add(array $a, array $b)
 {
     if (count($a) != count($b) || count($a[0]) != count($b[0])) {
         echo "Addition not possible\n";
