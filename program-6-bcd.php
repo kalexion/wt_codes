@@ -16,14 +16,14 @@ function transpose(array $matrix)
 function print_matrix(array $matrix)
 {
     foreach ($matrix as $row) {
-        echo implode(" ", $row) . "\n";
+        echo implode(" ", $row) . "<br>";
     }
 }
 
 function multiply(array $a, array $b)
 {
     if (count($a[0]) != count($b)) {
-        echo "Multiplication not possible\n";
+        echo "Multiplication not possible<br>";
         return [];
     }
 
@@ -48,7 +48,7 @@ function multiply(array $a, array $b)
 function add(array $a, array $b)
 {
     if (count($a) != count($b) || count($a[0]) != count($b[0])) {
-        echo "Addition not possible\n";
+        echo "Addition not possible<br>";
         return [];
     }
 
@@ -66,14 +66,14 @@ function add(array $a, array $b)
 $a = [[1, 2], [3, 4]];
 $b = [[5, 6], [7, 8]];
 
-echo "Matrix 1:\n";
+echo "Matrix 1:<br>";
 print_matrix($a);
 
-echo "\nMatrix 2:\n";
+echo "<br>Matrix 2:<br>";
 print_matrix($b);
 
-echo "\nProduct:\n";
+echo "<br>Product:<br>";
 print_matrix(multiply($a, $b));
 
-echo "\nSum:\n";
+echo "<br>Sum:<br>";
 print_matrix(add($a, $b));

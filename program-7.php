@@ -26,5 +26,5 @@ foreach ($words as $word) {
 }
 
 foreach ($statesList as $state) {
-    echo $state . "\n\n";
+    echo $state . "<br>";
 }
